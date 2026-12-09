@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://chang-yu-chang.github.io/changlab/people.html</loc>
-    <lastmod>2026-12-09T04:09:14.121Z</lastmod>
-  </url>
-  <url>
     <loc>https://chang-yu-chang.github.io/changlab/index.html</loc>
-    <lastmod>2026-12-09T04:09:07.440Z</lastmod>
-  </url>
-  <url>
-    <loc>https://chang-yu-chang.github.io/changlab/join.html</loc>
-    <lastmod>2026-12-09T04:18:06.745Z</lastmod>
-  </url>
-  <url>
-    <loc>https://chang-yu-chang.github.io/changlab/research.html</loc>
-    <lastmod>2026-10-15T01:43:05.170Z</lastmod>
-  </url>
-  <url>
-    <loc>https://chang-yu-chang.github.io/changlab/news.html</loc>
-    <lastmod>2026-08-31T03:07:31.406Z</lastmod>
+    <lastmod>2026-12-09T04:23:46.894Z</lastmod>
   </url>
   <url>
     <loc>https://chang-yu-chang.github.io/changlab/publications.html</loc>
-    <lastmod>2026-08-31T02:50:26.223Z</lastmod>
+    <lastmod>2026-12-09T04:04:55.023Z</lastmod>
+  </url>
+  <url>
+    <loc>https://chang-yu-chang.github.io/changlab/research.html</loc>
+    <lastmod>2026-12-09T04:04:55.023Z</lastmod>
+  </url>
+  <url>
+    <loc>https://chang-yu-chang.github.io/changlab/people.html</loc>
+    <lastmod>2026-12-09T04:23:46.894Z</lastmod>
+  </url>
+  <url>
+    <loc>https://chang-yu-chang.github.io/changlab/join.html</loc>
+    <lastmod>2026-12-09T04:23:46.894Z</lastmod>
+  </url>
+  <url>
+    <loc>https://chang-yu-chang.github.io/changlab/news.html</loc>
+    <lastmod>2026-12-09T04:04:55.023Z</lastmod>
   </url>
 </urlset>

@@ -44,6 +44,17 @@
   email: ""
   links: []
 
+- name: "Andhika Putra"
+  name_zh: ""
+  role: "Postdoc"
+  pronouns: "he/him"
+  image: "images/people/andhika.png"
+  bio: "Andhika’s (he/him) research is focused on understanding how species can adapt to a rapidly changing world. He is particularly interested on the way intraspecific genetic diversity – shaped by eco-evolutionary dynamics – affects the adaptive potential and ultimate trajectory of different populations. Prior to joining the group, he spent six years completing his Master’s and PhD in the Adaptive Evolution Lab at the University of Melbourne, where he developed an appreciation for bioinformatics and a debilitating allergy to his study system *Ambrosia artemisiifolia*.\n\nOutside of work, he enjoys a rotating variety of interests, including stamp collecting, watercolor, collage and movies."
+  email: "andhikarp@as.edu.tw"
+  links:
+    - label: "Google Scholar"
+      url: "https://scholar.google.com/citations?user=Q_47r40AAAAJ&hl=en"
+
 - name: "Yi-Zhen Yang"
   name_zh: "楊沂蓁"
   role: "2026 BRC Summer Intern"
