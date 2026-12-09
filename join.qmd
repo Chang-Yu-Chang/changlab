@@ -26,6 +26,8 @@ If you are interested in joining, please contact **Dr. Chang-Yu Chang** at [chan
 
 We anticipate hiring one **full-time Research Assistant** to help daily operation and supporting the research. We welcome candidates coming from diverse backgrounds (e.g., ecology, evolution, microbiology, genomics, theory, statistics, genetics, etc) and strong motivation in biodiversity, ecology and evolution.
 
+We are especially looking for candidates who are able to do **field work** and hold a valid **Taiwan driver's license**.
+
 Please see the [job post](https://www.sinica.edu.tw/recruitment_content/53/11885) for more details.
 
 :::
@@ -33,9 +35,9 @@ Please see the [job post](https://www.sinica.edu.tw/recruitment_content/53/11885
 ::: {.join-card}
 ### ![](images/icons/server-connection.svg){.icon} Postdoc
 
-We invite applications from postdoctoral researchers interested in microbial symbiosis, ecology, or evolutionary genomics.   
+We currently do not have a funded postdoc opening. However, we welcome inquiries from postdoctoral researchers interested in microbial symbiosis, ecology, or evolutionary genomics who **hold a fellowship or plan to apply for one**.
 
-Please see the [job post](https://www.sinica.edu.tw/recruitment_content/53/11886) for more details.
+Please email Dr. Chang-Yu Chang to discuss research interests and potential fellowship applications.
 :::
 
 ::: {.join-card}
@@ -44,7 +46,7 @@ Please see the [job post](https://www.sinica.edu.tw/recruitment_content/53/11886
 PhD students are recruited through the [Taiwan International Graduate Program (TIGP)](https://tigp.sinica.edu.tw/).  
 
 - The program provides a competitive stipend.  
-- The next application period runs **Nov 1, 2025 – Feb 1, 2026** for Fall 2026 admission.  
+- The current application period runs **Nov 1, 2026 – Feb 1, 2027** for Fall 2027 admission.  
 - More details: [TIGP Application Portal](https://tigp.apps.sinica.edu.tw/)  
 
 Prospective students are encouraged to reach out before applying to discuss research interests and potential projects. 

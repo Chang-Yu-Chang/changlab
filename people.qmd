@@ -11,18 +11,31 @@ library(yaml)
 people <- read_yaml("_data/people.yml")
 ```
  
-::: {.grid}
 ```{r}
 #| echo: false
-#| results: asis 
-for (i in seq_along(people)) {
-  person <- people[[i]]
-  cat(sprintf("::: {.g-col-md-4 .g-col-12}\n\n![](%s){.headshot-image}\n\n**%s %s**\n\n*%s*\n\n%s", person$image, person$name, if (!is.null(person$name_zh)) person$name_zh else "", person$role, person$bio))
-  if (!is.null(person$email) && nchar(person$email) > 0) cat(sprintf("\n\n**Email:** %s", person$email))
-  if (!is.null(person$links) && length(person$links) > 0) cat(sprintf("\n\n%s", paste(sprintf("[%s](%s)", sapply(person$links, function(x) x$label), sapply(person$links, function(x) x$url)), collapse=" · ")))
-  
-  cat("\n\n:::\n\n")
+render_people <- function(people) {
+  cat("::: {.grid}\n\n")
+  for (person in people) {
+    cat(sprintf("::: {.g-col-md-4 .g-col-12}\n\n![](%s){.headshot-image}\n\n**%s %s**\n\n*%s*\n\n%s", person$image, person$name, if (!is.null(person$name_zh)) person$name_zh else "", person$role, person$bio))
+    if (!is.null(person$email) && nchar(person$email) > 0) cat(sprintf("\n\n**Email:** %s", person$email))
+    if (!is.null(person$links) && length(person$links) > 0) cat(sprintf("\n\n%s", paste(sprintf("[%s](%s)", sapply(person$links, function(x) x$label), sapply(person$links, function(x) x$url)), collapse=" · ")))
+    cat("\n\n:::\n\n")
+  }
+  cat(":::\n\n")
 }
+is_alumni <- sapply(people, function(p) isTRUE(p$alumni))
 ```
-:::
 
+```{r}
+#| echo: false
+#| results: asis
+render_people(people[!is_alumni])
+```
+
+## Alumni
+
+```{r}
+#| echo: false
+#| results: asis
+render_people(people[is_alumni])
+```
