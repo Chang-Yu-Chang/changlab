@@ -1,5 +1,6 @@
 project:
   type: website
+  pre-render: Rscript scripts/stamp-dates.R
 
 pagetitle: "Laboratory of Microbial Symbiosis, Ecology, and Evolution"
 website:
@@ -24,6 +25,7 @@ website:
         href: join.qmd
   page-footer:
     left: "© 2025 Laboratory of Microbial Ecology and Evolution"
+    center: "Last updated: {{< var site_updated >}}"
     right: "Logo and assets design by Yueh Lu 盧悅"
 
 format:

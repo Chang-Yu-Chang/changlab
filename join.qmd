@@ -3,6 +3,8 @@ title: "Join Us"
 format: html
 ---
 
+*Last updated: {{< var join_updated >}}*
+
 We welcome applications from motivated students, postdocs, and research staff who are excited about **microbial symbiosis, ecology, and evolution**. Our group values every member of the team and strives to foster a **collaborative, inclusive, and curiosity-driven** environment where teamwork and creativity drive discovery.  
 
 Our research spans **community ecology**, **microbial ecology**, and **evolutionary genomics**, drawing inspiration from **ecological and evolutionary theory**, **quantitative genetics**, and **systems biology**. In practice, our work often combines multiple approaches:

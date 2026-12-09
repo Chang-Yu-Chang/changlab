@@ -4,3 +4,4 @@
 renv/
 
 **/*.quarto_ipynb
+_variables.yml
