@@ -1,3 +1,14 @@
+- date: "2026-12-02"
+  text: "The lab went on a three-day field trip to parks in Yilan! We also visited a citrus orchard. Sadly, we did not find any *Grona* there."
+  photos:
+    - image: "images/news/20261202.jpg"
+    - image: "images/news/20261203.jpg"
+
+- date: "2026-11-07"
+  text: "Tzu-Hsin presented his proposal at the Taiwan–Japan Ecology Symposium!"
+  photos:
+    - image: "images/news/20261107.jpg"
+
 - date: "2026-10-12"
   text: "We welcome Andhika Putra on board as a Academia Sinica Postdoc Fellow!"
   photos:
@@ -5,7 +16,7 @@
 
 
 - date: "2026-08-28"
-  text: "The lab's first sumemr intern Yi-Zhen Yang 楊沂蓁 slayed her first poster presentation!" 
+  text: "The lab's first summer intern Yi-Zhen Yang 楊沂蓁 slayed her first poster presentation!" 
   photos:
     - image: "images/news/20260828.jpg"
 
